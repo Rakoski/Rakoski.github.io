@@ -1,26 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
-  
+
 
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title id="pageTitle">Mateus Rakoski Software Engineer</title>
+  <title data-i18n="meta.pageTitle">Mateus Rakoski Software Engineer</title>
 
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="assets/images/my-avatar.png" .png"" type="image/svg+xml">
+  <link rel="shortcut icon" href="assets/images/my-avatar.png" type="image/svg+xml">
 
-  <!--
-    - custom css link
-  -->
   <link rel="stylesheet" href="assets/css/style.css">
 
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -28,15 +19,7 @@
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
   <main>
-
-    <!--
-      - #SIDEBAR
-    -->
 
     <aside class="sidebar" data-sidebar>
 
@@ -50,14 +33,13 @@
           <h1 class="name" title="Mateus Rakoski">Mateus Stainer Rakoski</h1>
 
           <div class="tags">
-            <p class="title" id="job">Software Engineer</p>
-            <p class="title" id="otherJob">FullStack Dev</p>
-
+            <p class="title" data-i18n="sidebar.job">Software Engineer</p>
+            <p class="title" data-i18n="sidebar.otherJob">FullStack Dev</p>
           </div>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
-          <span id="contact">Show Contacts</span>
+          <span data-i18n="sidebar.showContacts">Show Contacts</span>
           <ion-icon name="chevron-down"></ion-icon>
         </button>
 
@@ -70,73 +52,54 @@
         <ul class="contacts-list">
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="mail-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title">Email</p>
-
+              <p class="contact-title" data-i18n="sidebar.email">Email</p>
               <a href="mailto:mastrakoski@gmail.com" class="contact-link">mastrakoski@gmail.com</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="phone-portrait-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
+              <p class="contact-title" data-i18n="sidebar.phone">Phone</p>
               <a href="tel:+5544998260968" class="contact-link">+55 (44) 99136-6838</a>
             </div>
+          </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="calendar-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title">Github</p>
-
+              <p class="contact-title" data-i18n="sidebar.github">Github</p>
               <a href="https://github.com/Rakoski" class="contact-link">github.com/Rakoski</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="location-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title">Location</p>
-
+              <p class="contact-title" data-i18n="sidebar.location">Location</p>
               <a href="https://www.google.com/maps/d/u/0/viewer?mid=1xwoq78Mcq9A6JWb_prJqYxsHh60&hl=en_US&ll=49.346435966947254%2C154.73367382061932&z=13"
-                class="contact-link">Paraná, Brasil</a>
+                class="contact-link" data-i18n="sidebar.locationText">Paraná, Brazil</a>
             </div>
-
           </li>
 
           <li class="contact-item">
-
             <div class="icon-box">
               <ion-icon name="clipboard-outline"></ion-icon>
             </div>
-
             <div class="contact-info">
-              <p class="contact-title" id="curricu">Curriculum</p>
-
-              <a href="https://shorturl.at/DqYD3"
-                class="contact-link">Click CV</a>
+              <p class="contact-title" data-i18n="sidebar.curriculum">Curriculum</p>
+              <a href="https://shorturl.at/DqYD3" class="contact-link" data-i18n="sidebar.curriculumLink">Click CV</a>
             </div>
-
           </li>
 
         </ul>
@@ -144,13 +107,11 @@
         <div class="separator"></div>
 
         <ul class="social-list">
-
           <li class="social-item">
             <a href="https://www.linkedin.com/in/mateus-rakoski/" class="social-link">
               <ion-icon name="logo-LinkedIn" class="logo-linkedin"></ion-icon>
             </a>
           </li>
-
         </ul>
 
       </div>
@@ -158,43 +119,32 @@
     </aside>
 
 
-
-
-
-    <!--
-      - #main-content
-    -->
-
     <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
 
       <nav class="navbar">
 
         <ul class="navbar-list">
 
           <li class="navbar-item">
-            <button class="navbar-link active" data-nav-link>About</button>
+            <button class="navbar-link active" data-nav-link data-nav-key="about" data-i18n="nav.about">About</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
+            <button class="navbar-link" data-nav-link data-nav-key="resume" data-i18n="nav.resume">Resume</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
+            <button class="navbar-link" data-nav-link data-nav-key="portfolio" data-i18n="nav.portfolio">Portfolio</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Skills</button>
+            <button class="navbar-link" data-nav-link data-nav-key="skills" data-i18n="nav.skills">Skills</button>
           </li>
 
           <li>
             <div class="tags">
               <button id="toggle-language">
-                <img src="./assets/images/usa.svg" alt="Web development icon" id="language-icon" width="30">
+                <img src="./assets/images/usa.svg" alt="Language toggle" id="language-icon" width="30">
               </button>
             </div>
           </li>
@@ -203,27 +153,23 @@
 
       </nav>
 
-      <!--
-        - #ABOUT
-      -->
-
       <article class="about  active" data-page="about">
 
         <header>
-          <h2 class="h2 article-title" id="titleMainOne">About</h2>
+          <h2 class="h2 article-title" data-i18n="about.title">About</h2>
         </header>
 
         <section class="about-text">
-          <p id="textOne">
+          <p data-i18n="about.intro">
             I'm a Brazilian full-stack developer, passionate about innovation and problem-solving. With expertise in
             both front-end and back-end development, I excel in crafting intuitive user interfaces and architecting
             robust solutions. From HTML/CSS to Node.js and Spring Boot, I tackle every aspect of the development
-            process, constantly seeking new challenges to expand my skill set. <br>
+            process, constantly seeking new challenges to expand my skill set.
           </p>
 
-          <h1 id="descricao">Description</h1>
+          <h1 data-i18n="about.descriptionTitle">Description</h1>
 
-          <p id="textDuo">
+          <p data-i18n="about.description">
             I am an undergraduate Software Engineer from the Federal Institute of Paraná, Brazil. This is my portfolio,
             where I will showcase a little of my tech stack, test projects for vacancies, college projects, and training
             projects.
@@ -231,36 +177,11 @@
         </section>
 
 
-        <!--
-          - service
-        -->
-
         <section class="service">
 
-          <h3 class="h3 service-title" id="what">What I Do</h3>
+          <h3 class="h3 service-title" data-i18n="about.whatIDo">What I Do</h3>
 
           <ul class="service-list">
-<!-- 
-            <button class="">
-              <li class="service-item">
-
-                <div class="service-icon-box">
-                  <img src="./assets/images/mobile-engineering.svg" alt="Mobile development icon" width="60">
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title" id="mobile">Mobile Development</h4>
-
-                  <p class="service-item-text" id="textMobile">
-                    With expertise in both native, cross-platform, and Progressive Web App (PWA) development, I excel in
-                    crafting intuitive mobile solutions. Leveraging technologies like React Native, Flutter, and PWA
-                    standards, I ensure seamless user experiences while collaborating closely with teams to deliver
-                    impactful applications.
-                  </p>
-                </div>
-
-              </li>
-            </button> -->
 
             <button class="">
               <li class="service-item">
@@ -270,9 +191,9 @@
                 </div>
 
                 <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Front-end</h4>
+                  <h4 class="h4 service-item-title" data-i18n="about.frontendTitle">Front-end</h4>
 
-                  <p class="service-item-text" id="textFront">
+                  <p class="service-item-text" data-i18n="about.frontendText">
                     Specializing in creating modern and high-quality web interfaces, I leverage HTML/CSS, JavaScript,
                     React.js and Next.js to craft engaging user experiences. With a keen eye for design and functionality, I
                     ensure that each web application I develop is both visually appealing and user-friendly.
@@ -292,11 +213,11 @@
                 </div>
 
                 <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Back-end</h4>
+                  <h4 class="h4 service-item-title" data-i18n="about.backendTitle">Back-end</h4>
 
-                  <p class="service-item-text" id="textBack">
+                  <p class="service-item-text" data-i18n="about.backendText">
                     Bringing extensive expertise in back-end web development, I proficiently utilize
-                    Java and Spring boot for the JVM runtime environment. Additionally, my skills
+                    Java and Spring Boot for the JVM runtime environment. Additionally, my skills
                     extend to Node.js, where I deliver robust and scalable back-end solutions that
                     power modern web applications. With a focus on performance and reliability, I design and implement
                     efficient server-side architectures, ensuring seamless integration with front-end systems and
@@ -312,43 +233,20 @@
         </section>
 
 
-        <!--
-          - testimonials
-        -->
-
-        <!--
-          - The modal container holds the navbar of portfolio and resume
-        -->
-
         <div class="modal-container" data-modal-container>
-
           <div class="overlay" data-overlay></div>
-
           <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <!-- <ion-icon name="close-outline"></ion-icon> -->
-            </button>
-
+            <button class="modal-close-btn" data-modal-close-btn></button>
           </section>
-
         </div>
-
-
-        <!--
-          - clients
-        -->
 
       </article>
 
-      <!--
-        - #RESUME
-      -->
 
       <article class="resume" data-page="resume">
 
         <header>
-          <h2 class="h2 article-title" id="resume">Resume</h2>
+          <h2 class="h2 article-title" data-i18n="resume.title">Resume</h2>
         </header>
 
         <section class="timeline">
@@ -358,23 +256,17 @@
               <ion-icon name="book-outline"></ion-icon>
             </div>
 
-            <h3 class="h3" id="education">Education</h3>
+            <h3 class="h3" data-i18n="resume.education">Education</h3>
           </div>
 
           <ol class="timeline-list">
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title" id="institute">Federal Institute of Paraná</h4>
-
-              <span id="dateEduc">2023 — today</span>
-              <p class="timeline-text" id="textEduc">
+              <h4 class="h4 timeline-item-title" data-i18n="resume.instituteName">Federal Institute of Paraná</h4>
+              <span data-i18n="resume.eduDate">2023 — today</span>
+              <p class="timeline-text" data-i18n="resume.eduText">
                 Bachelorship in Software Engineering; Expected graduation date: Dec. 2026
               </p>
-
-            </li>
-
-
             </li>
 
           </ol>
@@ -388,78 +280,72 @@
               <ion-icon name="book-outline"></ion-icon>
             </div>
 
-            <h3 class="h3" id="xp">Experience</h3>
+            <h3 class="h3" data-i18n="resume.experience">Experience</h3>
           </div>
 
           <ol class="timeline-list">
 
             <li class="timeline-item">
               <a href="#">
-                <h4 class="h4 timeline-item-title">Icode - Software Engineer</h4>
+                <h4 class="h4 timeline-item-title" data-i18n="resume.nextageTitle">Nextage - Fullstack Software Engineer</h4>
               </a>
-              <span id="dateFour">Mar 2025 - Present</span>
-              <p class="timeline-text" id="textJobSeven">
-                Development of CRM systems and ERP business solutions
+              <div class="timeline-meta">
+                <span data-i18n="resume.nextageLocation">Brazil</span>
+                <span data-i18n="resume.nextageDate">Jun 2025 - Present</span>
+              </div>
+              <p class="timeline-text" data-i18n="resume.nextageBullet1">
+                Contributed to the implementation of B2B ERP systems with PHP, Laravel and jQuery.
               </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="textJobEight">
-                Developed an advanced AI audio transcription system in many of our clients bases.
+              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.nextageBullet2">
+                Built scalable systems with distributed architectures and microservices, leveraging my skills along with MySQL and PostgreSQL to maintain data integrity across multiple database nodes.
               </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="textJobNine">
-                Working with a problem-finding and dynamic environment where everyone contributes to the product 
-                while maintaining programming best practices and focusing on teamwork and client issue resolution.
+              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.nextageBullet3">
+                Led the implementation of B2B systems with Java, Spring Boot and React.js.
               </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="tecThree">
-                Technologies: Java, Spring Boot, Langchain4j, PostgreSQL, Jakarta EE, Self-hosting
+              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.nextageBullet4">
+                Developed original systems using Claude Code and AI, applying them to boost productivity and replace parts of legacy systems with modern, high-tech solutions — without giving up necessary processes, code reviews, observability, and concerns about client data protection.
+              </p>
+              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.nextageTech">
+                Technologies: PHP, Laravel, jQuery, Java, Spring Boot, React.js, MySQL, PostgreSQL, Claude Code
               </p>
             </li>
-            
+
             <li class="timeline-item">
               <a href="#">
-                <h4 class="h4 timeline-item-title">UniFatecie University Center - Software Engineer</h4>
+                <h4 class="h4 timeline-item-title" data-i18n="resume.unifatecieTitle">Centro Universitário Unifatecie - Fullstack Software Engineer</h4>
               </a>
-              <span id="dateThree">Mar 2024 - Mar 2025</span>
-              <p class="timeline-text" id="textJobFour">
-                Development and prototyping of educational systems for a Higher Education institution with more than 200,000 students across Brazil.
+              <div class="timeline-meta">
+                <span data-i18n="resume.unifatecieLocation">Brazil</span>
+                <span data-i18n="resume.unifatecieDate">Mar 2024 - Jun 2025</span>
+              </div>
+              <p class="timeline-text" data-i18n="resume.unifatecieBullet1">
+                Led the refactoring of our startup's website authentication system, which solved a major business problem and increased user growth by 25%.
               </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="textJobFive">
-                As an Engineer, involved in implementing improvements to a Free Courses platform, participating in its redesign, 
-                both in it's Backend and Frontend, transforming an architecture that had constant bottlenecks due to scale into 
-                one that can serve all students smoothly with spare processing capacity.
+              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.unifatecieBullet2">
+                Participated in the UI/UX redesign of our core B2C services, as well as the refactoring of most back-end services to achieve optimization and better use of scalability techniques leveraging Azure and Blob Storage.
               </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="textJobSix">
-                Working with agile methodologies including Scrum and Kanban, utilizing CI/CD (Azure DevOps) and Git Flow, 
-                while maintaining programming best practices and focusing on teamwork and client issue resolution.
+              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.unifatecieBullet3">
+                Applied my knowledge of Azure services to better scale our startup's platform for new users, in addition to making our products scalable and highly available.
               </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="tecTwo">
-                Technologies: NextJS, React, Spring Boot, SQL Server, Azure Cloud
+              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.unifatecieTech">
+                Technologies: Next.js, React, Spring Boot, SQL Server, Azure Cloud, Azure Blob Storage
               </p>
             </li>
 
             <li class="timeline-item">
-
               <a href="https://www.apicesistemas.com.br/index">
-                <h4 class="h4 timeline-item-title" id="dateOne">Ápice Sistemas - Software Engineer Intern</h4>
+                <h4 class="h4 timeline-item-title" data-i18n="resume.apiceTitle">Ápice Sistemas - Fullstack Software Engineer</h4>
               </a>
-
-              <span id="dateDuo">Jun 2023 — Mar 2024</span>
-
-              <p class="timeline-text" id="textJobOne">
-                Contributing to the creation, refactoring and maintenance of web services, optimizing for better
-                performance on low-resource devices.
+              <div class="timeline-meta">
+                <span data-i18n="resume.apiceLocation">Brazil</span>
+                <span data-i18n="resume.apiceDate">Jun 2023 - Mar 2024</span>
+              </div>
+              <p class="timeline-text" data-i18n="resume.apiceBullet1">
+                Built and maintained back-end APIs with Express.js, Node.js, TypeScript and JavaScript, and the front-end with React.js and Redux, along with projects in MySQL, also leveraging AWS.
               </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="textJobDuo">
-                Acting on restaurant management projects, from stock control, condominium management,
-                specifically access control with biometric recognition, integration with ERP, among other projects
-                provided by the company
+              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.apiceTech">
+                Technologies: Express.js, Node.js, TypeScript, JavaScript, React.js, Redux, MySQL, AWS
               </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="textJobTree">
-                Applied agile methodologies, including Scrum with Kanban usage, teamwork, and deployment to local and
-                cloud servers using CI/CD Pipelines, Docker and Cloudflare.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" id="tecOne">
-                Technologies: JavaScript, Node.js, React.js, React Native, Express.js, MySQL, Git, GitHub
-              </p>
-
             </li>
 
           </ol>
@@ -468,119 +354,87 @@
 
       </article>
 
-      <!--
-        - #PORTFOLIO
-      -->
 
       <article class="portfolio" data-page="portfolio">
 
         <header>
-          <h2 class="h2 article-title" id="projectText">Projects</h2>
+          <h2 class="h2 article-title" data-i18n="portfolio.title">Projects</h2>
         </header>
 
         <section class="projects">
 
           <div class="filter-select-box">
-
             <button class="filter-select" data-select>
-
               <div class="select-icon">
                 <ion-icon name="chevron-down"></ion-icon>
               </div>
-
             </button>
-
           </div>
 
           <ul class="project-list">
 
             <li class="project-item  active" data-filter-item data-category="3d modeling">
               <a href="https://amaer.com.br">
-
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/amaer.png" alt="Leetcode Problem Storer web app" loading="lazy">
+                  <img src="./assets/images/amaer.png" alt="Amaer website" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Amaer</h3>
-
-                <p class="project-category">Local Aeronautics Association website. Built as an extension project with massive teamwork and use of scrum, this is one of my very best Projects! Uses Mysql, React and Node.js.</p>
-
+                <h3 class="project-title" data-i18n="portfolio.amaerTitle">Amaer</h3>
+                <p class="project-category" data-i18n="portfolio.amaerText">Local Aeronautics Association website. Built as an extension project with massive teamwork and use of scrum, this is one of my very best projects! Uses MySQL, PHP and Laravel.</p>
               </a>
             </li>
 
             <li class="project-item  active" data-filter-item data-category="3d modeling">
               <a href="https://divulgaif.com.br">
-
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
                   <img src="./assets/images/divulgaif.png" alt="DivulgaIF - Project Showcasing website for IFPR's students" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">DivulgaIF</h3>
-
-                <p class="project-category">Project Showcasing website for IFPR's students. Built as coursework but I went overboard including CI/CD pipelines, project patterns and microservice architecture to showcase we can manage complexity. Uses AWS, PostgreSQL, Java, Spring Boot and React.  </p>
-
+                <h3 class="project-title" data-i18n="portfolio.divulgaifTitle">DivulgaIF</h3>
+                <p class="project-category" data-i18n="portfolio.divulgaifText">Project showcasing website for IFPR's students. Built as coursework but I went overboard including CI/CD pipelines, project patterns and microservice architecture to showcase we can manage complexity. Uses AWS, PostgreSQL, Java, Spring Boot and React.</p>
               </a>
             </li>
 
             <li class="project-item  active" data-filter-item data-category="3d modeling">
               <a href="https://mrakoski.tech">
-
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
                   <img src="./assets/images/nahero-Picsart-AiImageEnhancer.png" alt="Nahero - Free Practice Exams." loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Nahero</h3>
-
-                <p class="project-category">Free Practice Exams. Built primarily after I struggled to find good practice exams for the AWS Cloud Practitioner Test. Uses AWS, PostgreSQL, Java, Spring Boot, Angular and Python for data collection.</p>
-
+                <h3 class="project-title" data-i18n="portfolio.naheroTitle">Nahero</h3>
+                <p class="project-category" data-i18n="portfolio.naheroText">Free practice exams. Built primarily after I struggled to find good practice exams for the AWS Cloud Practitioner test. Uses AWS, PostgreSQL, Java, Spring Boot, Angular and Python for data collection.</p>
               </a>
             </li>
 
             <li class="project-item  active" data-filter-item data-category="3d modeling">
               <a href="https://github.com/Rakoski/leetcode-problem-storer">
-
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
                   <img src="./assets/images/project-9.png" alt="Leetcode Problem Storer web app" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Leetcode Problem Storage web app</h3>
-
-                <p class="project-category">Leetcode problem storage web app built using Turborepo, Relay, TypeScript, Node.js, React.js, Next.js, GraphQL, and MongoDB. It allows users to store and organize their leetcode problems they have solved. </p>
-
+                <h3 class="project-title" data-i18n="portfolio.leetcodeTitle">Leetcode Problem Storage web app</h3>
+                <p class="project-category" data-i18n="portfolio.leetcodeText">Leetcode problem storage web app built using Turborepo, Relay, TypeScript, Node.js, React.js, Next.js, GraphQL, and MongoDB. It allows users to store and organize the leetcode problems they have solved.</p>
               </a>
             </li>
 
             <li class="project-item  active" data-filter-item data-category="building drawing">
               <a href="https://github.com/Rakoski/arq-sim-c-processador">
-
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/Signal-cpu-vs-gpu-comparison-Thumb.webp" alt="Apice's management system" loading="lazy">
+                  <img src="./assets/images/Signal-cpu-vs-gpu-comparison-Thumb.webp" alt="Monocycle CPU Simulator" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Monocicle CPU Simulator</h3>
-
-                <p class="project-category">Monocicle pipeline CPU Simulator. Supports bare-metal. Made in C & Bash.</p>
-
+                <h3 class="project-title" data-i18n="portfolio.cpuTitle">Monocycle CPU Simulator</h3>
+                <p class="project-category" data-i18n="portfolio.cpuText">Monocycle pipeline CPU simulator. Supports bare-metal. Made in C & Bash.</p>
               </a>
             </li>
 
@@ -590,199 +444,82 @@
 
       </article>
 
-      <!--
-        - #CONTACT
-      -->
 
       <article class="contact" data-page="skills">
 
         <header>
-          <h2 class="h2 article-title" id="habilidades">Skills</h2>
+          <h2 class="h2 article-title" data-i18n="skills.title">Skills</h2>
         </header>
 
         <section class="skill">
 
-          <h3 class="h3 skills-title" id="ling">Languages</h3>
+          <h3 class="h3 skills-title" data-i18n="skills.languages">Languages</h3>
 
           <ul class="skills-list content-card">
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Python</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Javascript</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Java</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">C</h5>
-              </div>
-            </li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Python</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Javascript</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Java</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">C</h5></div></li>
           </ul>
 
 
-          <h3 class="h3 skills-title">Frameworks & Libraries</h3>
+          <h3 class="h3 skills-title" data-i18n="skills.frameworks">Frameworks & Libraries</h3>
 
           <ul class="skills-list content-card">
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Next.js</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">React.js</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Node.js</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Spring Boot</h5>
-              </div>
-            </li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Next.js</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">React.js</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Node.js</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Spring Boot</h5></div></li>
           </ul>
 
-          <h3 class="h3 skills-title">ORMs & Database</h3>
+          <h3 class="h3 skills-title" data-i18n="skills.databases">ORMs & Database</h3>
 
           <ul class="skills-list content-card">
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Hibernate</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Sequelize</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">MySQL</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">SQL Server</h5>
-              </div>
-            </li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Hibernate</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Sequelize</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">MySQL</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">SQL Server</h5></div></li>
           </ul>
 
-          <h3 class="h3 skills-title">Testing & DevOps</h3>
+          <h3 class="h3 skills-title" data-i18n="skills.testingDevops">Testing & DevOps</h3>
 
           <ul class="skills-list content-card">
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Vitest</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">JUnit</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">AWS</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">EC2</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">S3</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Docker</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Git & GitHub</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Azure DevOps</h5>
-              </div>
-            </li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Vitest</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">JUnit</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">AWS</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">EC2</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">S3</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Docker</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Git & GitHub</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Azure DevOps</h5></div></li>
           </ul>
 
-          <h3 class="h3 skills-title">Soft Skills</h3>
+          <h3 class="h3 skills-title" data-i18n="skills.softSkills">Soft Skills</h3>
 
           <ul class="skills-list content-card">
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" id="metodologias">Agile Methodologies</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" id="communication">Effective Communication</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" id="solving">Problem-solving</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" id="vizinho">Good Neighbor</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" id="teamwork">Teamwork</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" id="time-management">Time Management</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" id="stress-management">Stress Management</h5>
-              </div>
-            </li>
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5" id="resilience">Resilience</h5>
-              </div>
-            </li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.agile">Agile Methodologies</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.communication">Effective Communication</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.problemSolving">Problem-solving</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.goodNeighbor">Good Neighbor</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.teamwork">Teamwork</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.timeManagement">Time Management</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.stressManagement">Stress Management</h5></div></li>
+            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.resilience">Resilience</h5></div></li>
           </ul>
 
-          <h3 class="h3 skills-title" id="workS">Solidarity Work</h3>
+          <h3 class="h3 skills-title" data-i18n="skills.solidarityWork">Solidarity Work</h3>
 
           <ul class="skills-list content-card">
             <li class="skills-item">
               <a href="https://www.instagram.com/spap_paranavai/">
                 <div class="title-wrapper">
                   <img src="./assets/images/cleo.jpeg" alt="Cleo" class="circular-image">
-                  <h5 class="h5" id="cleo">Help SPAP! Local Animal's protection center</h5>
-                 
+                  <h5 class="h5" data-i18n="skills.spapText">Help SPAP! Local Animal's protection center</h5>
                 </div>
-                <h5 class="h5" id="cleo">instagram.com/spap</h5>
+                <h5 class="h5" data-i18n="skills.spapInstagram">instagram.com/spap</h5>
               </a>
             </li>
           </ul>
-
 
         </section>
 
@@ -791,182 +528,14 @@
     </div>
 
   </main>
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
 
-  <!--
-    - ionicon link
-  -->
+  <script src="./assets/js/script.js"></script>
+  <script src="./assets/locales/translations.js"></script>
+  <script src="./assets/js/i18n.js"></script>
+
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 
-  <script>
-    const toggleLanguageButton = document.getElementById('toggle-language');
-    const languageIcon = document.getElementById('language-icon');
-
-    toggleLanguageButton.addEventListener('click', () => {
-      const currentLanguage = document.documentElement.lang;
-      const job = document.getElementById('job');
-      const titleMainOne = document.getElementById('titleMainOne');
-      const textOne = document.getElementById('textOne');
-      const descricao = document.getElementById('descricao');
-      const textDuo = document.getElementById('textDuo');
-      const what = document.getElementById('what');
-      const textFront = document.getElementById('textFront');
-      const textBack = document.getElementById('textBack');
-      const resume = document.getElementById('resume');
-      const education = document.getElementById('education');
-      const institute = document.getElementById('institute');
-      const dateEduc = document.getElementById('dateEduc');
-      const textEduc = document.getElementById('textEduc');
-      const xp = document.getElementById('xp');
-      const dateOne = document.getElementById('dateOne'); 
-      const textJobOne = document.getElementById('textJobOne');
-      const textJobDuo = document.getElementById('textJobDuo');
-      const textJobTree = document.getElementById('textJobTree');
-      const textJobFour = document.getElementById('textJobFour');
-      const textJobFive = document.getElementById('textJobFive');
-      const textJobSix = document.getElementById('textJobSix');
-      const textJobSeven = document.getElementById('textJobSeven');
-      const textJobEight = document.getElementById('textJobEight');
-      const textJobNine = document.getElementById('textJobNine');
-      const tecOne = document.getElementById('tecOne');
-      const tecTwo = document.getElementById('tecTwo');
-      const tecThree = document.getElementById('tecThree');
-      const dateDuo = document.getElementById('dateDuo');
-      const dateThree = document.getElementById('dateThree');
-      const dateFour = document.getElementById('dateFour');
-      const projectText = document.getElementById('projectText');
-      const progress = document.getElementById('progress');
-      const habilidades = document.getElementById('habilidades');
-      const ling = document.getElementById('ling');
-      const metodologias = document.getElementById('metodologias');
-      const communication = document.getElementById('communication');
-      const solving = document.getElementById('solving');
-      const vizinho = document.getElementById('vizinho');
-      const teamwork = document.getElementById('teamwork');
-      const timemanagement = document.getElementById('time-management');
-      const stressmanagement = document.getElementById('stress-management');
-      const resilience = document.getElementById('resilience');
-      const otherJob = document.getElementById('otherJob');
-      const contact = document.getElementById('contact');
-      const curricu = document.getElementById('curricu');
-      const pageTitle = document.getElementById('pageTitle');
-      const workS = document.getElementById('workS');
-      const cleo = document.getElementById('cleo');
-
-
-      if (currentLanguage === 'en') {
-        console.log('pt-br');
-        console.log("textFront: ", textFront.innerHTML)
-        document.documentElement.lang = 'pt-br';
-        languageIcon.src = "./assets/images/br.svg";
-        job.innerHTML = 'Eng. de Software';
-
-        titleMainOne.innerHTML = 'Sobre';
-        textOne.innerHTML = 'Sou um desenvolvedor full-stack brasileiro, apaixonado por inovação e resolução de problemas. Com expertise em desenvolvimento front-end e back-end, me destaco na criação de interfaces de usuário intuitivas e na arquitetura de soluções robustas. De HTML/CSS a Node.js e Spring Boot, abordo todos os aspectos do processo de desenvolvimento, buscando constantemente novos desafios para expandir meu conjunto de habilidades.';
-        descricao.innerHTML = 'Descrição';
-        textDuo.innerHTML = 'Sou um estudante de Engenharia de Software do Instituto Federal do Paraná, Brasil. Este é meu portfólio, onde mostrarei um pouco da minha experiência técnica, projetos de teste para vagas, projetos de faculdade e projetos de treinamento.';
-        what.innerHTML = 'O que eu faço';
-        textFront.innerHTML = 'Especializado na criação de interfaces web modernas e de alta qualidade, aproveito HTML/CSS, JavaScript e React.js para criar experiências de usuário envolventes. Com um olhar atento para o design e a funcionalidade, garanto que cada aplicativo web que desenvolvo seja visualmente atraente e fácil de usar. Além disso, minha experiência se estende ao desenvolvimento de designs responsivos, garantindo experiências perfeitas em vários dispositivos e tamanhos de tela.';
-        textBack.innerHTML = 'Trabalhando com extensa experiência em desenvolvimento web back-end, utilizo proficientemente JavaScript/TypeScript com Express.js para o ambiente de execução Node.js. Além disso, minhas habilidades se estendem ao framework Spring Boot do Java, onde entrego soluções back-end robustas e escaláveis que alimentam aplicativos web modernos. Com foco em desempenho e confiabilidade, projeto e implemento arquiteturas eficientes do lado do servidor, garantindo integração perfeita com sistemas front-end e fornecendo funcionalidades seguras de gerenciamento de dados.';
-        resume.innerHTML = 'Currículo';
-        education.innerHTML = 'Educação';
-        institute.innerHTML = 'Instituto Federal do Paraná';
-        dateEduc.innerHTML = '2023 — hoje';
-        textEduc.innerHTML = 'Bacharelado em Engenharia de Software; Data de formatura prevista: Dez. 2024';
-        xp.innerHTML = 'Experiência';
-        textJobOne.innerHTML = 'Contribuindo para a criação, refatoração e manutenção de serviços web, otimizando para melhor desempenho em dispositivos de baixos recursos.';
-        textJobDuo.innerHTML = 'Atuando em projetos de gestão de restaurantes, desde servidor de impressão até controle de estoque, gestão de condomínios, especificamente controle de acesso com reconhecimento biométrico, integração com ERP, entre outros projetos fornecidos pela empresa';
-        textJobTree.innerHTML = 'Aplicação de metodologias ágeis, incluindo Scrum com uso de Kanban, trabalho em equipe e implantação em servidores locais e em nuvem usando Pipelines CI/CD, Docker e Cloudflare.';
-        tecOne.innerHTML = 'Tecnologias: JavaScript, Node.js, React.js, React Native, Express.js, MySQL, Git, GitHub';
-        textJobFour.innerHTML = 'Contribuindo para a criação, refatoração e manutenção de serviços web, otimizando para melhor desempenho em dispositivos de baixos recursos.';
-        textJobFive.innerHTML = 'Atuando em projetos de gestão de restaurantes, desde servidor de impressão até controle de estoque, gestão de condomínios, especificamente controle de acesso com reconhecimento biométrico, integração com ERP, entre outros projetos fornecidos pela empresa';
-        textJobSix.innerHTML = 'Aplicação de metodologias ágeis, incluindo Scrum com uso de Kanban, trabalho em equipe e implantação em servidores locais e em nuvem usando Pipelines CI/CD, Docker e Cloudflare.';
-        textJobSeven.innerHTML = 'Contribuindo para a criação, refatoração e manutenção de serviços web, otimizando para melhor desempenho em dispositivos de baixos recursos.';
-        textJobEight.innerHTML = 'Atuando em projetos de gestão de restaurantes, desde servidor de impressão até controle de estoque, gestão de condomínios, especificamente controle de acesso com reconhecimento biométrico, integração com ERP, entre outros projetos fornecidos pela empresa';
-        textJobNine.innerHTML = 'Working with a problem-finding and dynamic environment where everyone contributes to the product while maintaining programming best practices and focusing on teamwork and client issue resolution.';
-        tecThree.innerHTML = 'Tecnologias: Java, Spring Boot, Langchain4j, PostgreSQL, Jakarta EE, Node.js, Python, Bare-metal';
-        dateOne.innerHTML = 'Ápice - Engenheiro de software e desenvolvedor fullstack'
-        dateDuo.innerHTML = 'Jan 2023 — Mar 2024';
-        dateThree.innerHTML = 'Mar 2024 — Mar 2025';
-        dateFour.innerHTML = 'Mar 2025 — Present';
-        projectText.innerHTML = 'Projetos';
-        habilidades.innerHTML = 'Habilidades';
-        ling.innerHTML = 'Linguagens';
-        metodologias.innerHTML = 'Metodologias Ágeis';
-        communication.innerHTML = 'Comunicação Eficaz';
-        solving.innerHTML = 'Resolução de Problemas';
-        vizinho.innerHTML = 'Bom Vizinho';
-        teamwork.innerHTML = 'Trabalho em Equipe';
-        timemanagement.innerHTML = 'Gestão do Tempo';
-        stressmanagement.innerHTML = 'Gestão do Estresse';
-        resilience.innerHTML = 'Resiliência';
-        otherJob.innerHTML = 'Desenvolvedor FullStack';
-        contact.innerHTML = 'Contato';
-        curricu.innerHTML = 'Currículo';
-        pageTitle.innerHTML = 'Portfólio pessoal!'
-        workS.innerHTML = 'Trabalho Solidário';
-        cleo.innerHTML = 'Ajude Cleo';
-
-
-      } else {
-        console.log('en');
-        document.documentElement.lang = 'en';
-        languageIcon.src = "./assets/images/usa.svg";
-        job.innerHTML = 'Software Engineer';
-
-        titleMainOne.innerHTML = 'About';
-        textOne.innerHTML = 'I\'m a Brazilian full-stack developer, passionate about innovation and problem-solving. With expertise in both front-end and back-end development, I excel in crafting intuitive user interfaces and architecting robust solutions. From HTML/CSS to Node.js and Spring Boot, I tackle every aspect of the development process, constantly seeking new challenges to expand my skill set.';
-        descricao.innerHTML = 'Description';
-        textDuo.innerHTML = 'I am an undergraduate Software Engineer from the Federal Institute of Paraná, Brazil. This is my portfolio, where I will showcase a little of my tech stack, test projects for vacancies, college projects, and training projects.';
-        what.innerHTML = 'What I Do';
-        textFront.innerHTML = 'Specializing in creating modern and high-quality web interfaces, I leverage HTML/CSS, JavaScript, and React.js to craft engaging user experiences. With a keen eye for design and functionality, I ensure that each web application I develop is both visually appealing and user-friendly. Additionally, my expertise extends to developing responsive designs, guaranteeing seamless experiences across various devices and screen sizes.';
-        textBack.innerHTML = 'Bringing extensive expertise in back-end web development, I proficiently utilize JavaScript/TypeScript with Express.js for the Node.js runtime environment. Additionally, my skills extend to Java\'s Spring Boot framework, where I deliver robust and scalable back-end solutions that power modern web applications. With a focus on performance and reliability, I design and implement efficient server-side architectures, ensuring seamless integration with front-end systems and providing secure data management functionalities.';
-        resume.innerHTML = 'Resume';
-        education.innerHTML = 'Education';
-        institute.innerHTML = 'Federal Institute of Paraná';
-        dateEduc.innerHTML =  '2023 — today';
-        textEduc.innerHTML = 'Bachelorship in Software Engineering; Expected graduation date: Dec. 2024';
-        xp.innerHTML = 'Experience';
-        textJobOne.innerHTML = 'Contributing to the creation, refactoring and maintenance of web services, optimizing for better performance on low-resource devices.';
-        textJobDuo.innerHTML = 'Acting on restaurant management projects, from print server to stock control, condominium management, specifically access control with biometric recognition, integration with ERP, among other projects provided by the company';
-        textJobTree.innerHTML = 'Applied agile methodologies, including Scrum with Kanban usage, teamwork, and deployment to local and cloud servers using CI/CD Pipelines, Docker and Cloudflare.';
-        textJobFour.innerHTML = 'Development and prototyping of educational systems for a Higher Education institution with more than 200,000 students across Brazil.';
-        textJobFive.innerHTML = 'As an Engineer, involved in implementing improvements to a Free Courses platform, participating in its redesign, both in its Backend and Frontend, transforming an architecture that had constant bottlenecks due to scale into one that can serve all students smoothly with spare processing capacity.';
-        textJobSix.innerHTML = 'Working with agile methodologies including Scrum and Kanban, utilizing CI/CD (Azure DevOps) and Git Flow, while maintaining programming best practices and focusing on teamwork and client issue resolution.';
-        tecTwo.innerHTML = 'Tecnologies: JavaScript, Node.js, React.js, Next.js, Java, Spring Boot, SQL Server, Express.js, MySQL, Git, Azure Cloud.';
-        textJobSeven.innerHTML = ' Development of CRM systems and ERP business solutions';
-        textJobEight.innerHTML = 'Developed an advanced AI audio transcription system in many of our clients bases.';
-        textJobNine.innerHTML = 'Aplicação de metodologias ágeis, incluindo Scrum com uso de Kanban, trabalho em equipe e implantação em servidores locais e em nuvem usando Pipelines CI/CD, Docker e Cloudflare.';
-        tecThree.innerHTML = 'Tecnologias: Java, Spring Boot, Langchain4j, PostgreSQL, Jakarta EE, Node.js, Python, Bare-metal';
-        dateDuo.innerHTML = 'Jan 2023 — Mar 2024';
-        dateThree.innerHTML = 'Mar 2024 — Mar 2024';
-        dateFour.innerHTML = 'Mar 2024 — Present';
-        tecOne.innerHTML = 'Technologies: JavaScript, Node.js, React.js, React Native, Express.js, MySQL, Git, GitHub';
-        dateOne.innerHTML = 'Ápice - Software Engineer and fullstack developer'
-        projectText.innerHTML = 'Projects';
-        habilidades.innerHTML = 'Skills';
-        ling.innerHTML = 'Languages';
-        metodologias.innerHTML = 'Agile Methodologies';
-        communication.innerHTML = 'Effective Communication';
-        solving.innerHTML = 'Problem-solving';
-        vizinho.innerHTML = 'Good Neighbor';
-        teamwork.innerHTML = 'Teamwork';
-        timemanagement.innerHTML = 'Time Management';
-        stressmanagement.innerHTML = 'Stress Management';
-        resilience.innerHTML = 'Resilience';
-        otherJob.innerHTML = 'FullStack Developer';
-        contact.innerHTML = 'Show Contacts';
-        curricu.innerHTML = 'Curriculum';
-        pageTitle.innerHTML = 'Personal Portfolio!';
-        workS.innerHTML = 'Solidarity Work';
-        cleo.innerHTML = 'Help Cleo';
-      }
-    });
-  </script>
 </body>
 
 </html>

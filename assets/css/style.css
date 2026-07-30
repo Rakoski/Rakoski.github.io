@@ -644,6 +644,14 @@ main {
   line-height: 1.6;
 }
 
+.timeline-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
 .timeline-item:not(:last-child)::before {
   content: "";
   position: absolute;
