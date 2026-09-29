@@ -65,7 +65,7 @@
     "amaerText": "Local Aeronautics Association website. Built as an extension project with massive teamwork and use of scrum, this is one of my very best projects! Uses MySQL, PHP and Laravel.",
     "divulgaifTitle": "DivulgaIF",
     "divulgaifText": "Project showcasing website for IFPR's students. Built as coursework but I went overboard including CI/CD pipelines, project patterns and microservice architecture to showcase we can manage complexity. Uses AWS, PostgreSQL, Java, Spring Boot and React.",
-    "naheroTitle": "Nahero",
+    "naheroTitle": "nahero.site",
     "naheroText": "Free practice exams. Built primarily after I struggled to find good practice exams for the AWS Cloud Practitioner test. Uses AWS, PostgreSQL, Java, Spring Boot, Angular and Python for data collection.",
     "leetcodeTitle": "Leetcode Problem Storage web app",
     "leetcodeText": "Leetcode problem storage web app built using Turborepo, Relay, TypeScript, Node.js, React.js, Next.js, GraphQL, and MongoDB. It allows users to store and organize the leetcode problems they have solved.",
