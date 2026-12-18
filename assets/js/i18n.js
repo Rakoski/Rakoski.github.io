@@ -120,7 +120,6 @@ const PT = {
   'edu.causeTitle': 'Ajude a SPAP!',
   'edu.causeText': 'A sociedade protetora dos animais de Paranavaí. A Cleo aprova esta mensagem.',
 
-  'contact.phone': 'telefone',
   'contact.cvLink': 'abrir o currículo ↗',
   'contact.location': 'local',
   'contact.locationText': 'Paraná, Brasil · UTC−3',

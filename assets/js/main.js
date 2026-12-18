@@ -352,7 +352,7 @@
     email: 'mailto:mastrakoski@gmail.com',
     github: 'https://github.com/Rakoski',
     linkedin: 'https://www.linkedin.com/in/mateus-rakoski/',
-    cv: 'https://shorturl.at/DqYD3',
+    cv: 'assets/Mateus-Rakoski-CV.pdf',
     nahero: 'https://nahero.site'
   };
   const SECTIONS = {
