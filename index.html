@@ -69,7 +69,6 @@
     <div class="side-extra">
       <a class="side-cv" href="https://shorturl.at/DqYD3" target="_blank" rel="noopener">» <span data-i18n="nav.cv">cv</span> ↗</a>
       <p class="side-clock"><span data-i18n="side.time">local time</span> <b id="clock">--:--</b></p>
-      <p class="side-best" data-i18n="side.best">best viewed at 1024×768<br>in any browser</p>
     </div>
   </header>
 
@@ -160,7 +159,7 @@
       <div class="wrap">
         <header class="sh reveal">
           <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">cat about.md</span></p>
-          <h2 data-i18n="about.title">Software engineering, <em>front to back.</em></h2>
+          <h2 class="sr-only" data-i18n="nav.about">about</h2>
         </header>
 
         <div class="about-grid">
@@ -205,8 +204,7 @@
       <div class="wrap">
         <header class="sh reveal">
           <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">git log --author="mateus" --graph</span></p>
-          <h2 data-i18n="exp.title">Shipped to <em>prod.</em></h2>
-          <p class="sh-sub" data-i18n="exp.sub">The systems I worked on, the stack they ran on, and what changed because of it.</p>
+          <h2 data-i18n="exp.title">shipped to <em>prod</em></h2>
         </header>
 
         <ol class="gitlog">
@@ -267,8 +265,7 @@
       <div class="wrap">
         <header class="sh reveal">
           <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">ls -la ./projects</span></p>
-          <h2 data-i18n="proj.title">After <em>hours.</em></h2>
-          <p class="sh-sub" data-i18n="proj.sub">Coursework I took too far, a real client, and a product born out of frustration.</p>
+          <h2 class="sr-only" data-i18n="nav.projects">projects</h2>
         </header>
 
         <div class="projects">
@@ -278,7 +275,7 @@
             <div class="p-body">
               <p class="p-perm">drwxr-xr-x &nbsp;mateus &nbsp;<span data-i18n="proj.nahero.tag">product · live</span></p>
               <h3>nahero.site/ <span class="new-badge" data-i18n="proj.new">NEW!</span></h3>
-              <p class="p-desc" data-i18n="proj.nahero.desc">Free practice exams. It started when I couldn't find good practice tests for the AWS Cloud Practitioner exam, so I built them, with Python handling data collection.</p>
+              <p class="p-desc" data-i18n="proj.nahero.desc">Free practice exams. It started when I couldn't find good practice tests for the AWS Cloud Practitioner exam, so I built them, with Python handling data collection. Today it has 200+ users and paying customers.</p>
               <ul class="tags"><li>aws</li><li>postgresql</li><li>java</li><li>spring-boot</li><li>angular</li><li>python</li></ul>
               <span class="p-open">$ open nahero.site ↗</span>
             </div>
@@ -300,7 +297,7 @@
             <div class="p-body">
               <p class="p-perm">drwxr-xr-x &nbsp;mateus &nbsp;<span data-i18n="proj.amaer.tag">real client · extension project</span></p>
               <h3>amaer/</h3>
-              <p class="p-desc" data-i18n="proj.amaer.desc">Website for the local aeronautics association. An extension project built by a big team running Scrum for real, and still one of my favorites.</p>
+              <p class="p-desc" data-i18n="proj.amaer.desc">Website for the local aeronautics association. An extension project.</p>
               <ul class="tags"><li>mysql</li><li>php</li><li>laravel</li></ul>
               <span class="p-open">$ open amaer.com.br ↗</span>
             </div>
@@ -407,8 +404,7 @@
       <div class="wrap">
         <header class="sh reveal">
           <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">./contact.sh</span></p>
-          <h2 data-i18n="contact.title">Let's build <em>something.</em></h2>
-          <p class="sh-sub" data-i18n="contact.sub">A job, a project or a hard problem. My inbox is open.</p>
+          <h2 class="sr-only" data-i18n="nav.contact">contact</h2>
         </header>
 
         <a class="big-mail reveal" href="mailto:mastrakoski@gmail.com">mastrakoski@gmail.com<span class="caret" aria-hidden="true"></span></a>
@@ -438,8 +434,6 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-
-      <p class="counter"><span data-i18n="foot.counter">you have visited this page</span> <span class="odometer" id="counter">000001</span> <span data-i18n="foot.times">time(s) from this browser</span></p>
 
       <nav class="webring" aria-label="Webring">
         <p class="ring-title"><span aria-hidden="true">☠</span> <span data-i18n="foot.ring">the Rakoski webring</span> <span aria-hidden="true">☠</span></p>

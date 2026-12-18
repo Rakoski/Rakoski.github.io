@@ -76,6 +76,8 @@ kbd { font-family: inherit; color: var(--ink); border: 1px solid var(--line-2); 
 
 :focus-visible { outline: 1px dashed var(--g-hi); outline-offset: 3px; }
 
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
 .wrap { width: min(1160px, 100% - 48px); margin-inline: auto; }
 
 .skip-link {
@@ -247,7 +249,6 @@ html.booting .boot {
 .side-cv:hover { color: var(--g-hi); }
 .side-clock { color: var(--muted); padding: 6px 8px; border: 2px inset #1f7a2c; }
 .side-clock b { float: right; color: var(--g-hi); font-family: var(--pixel); font-size: 1.2rem; font-weight: 400; line-height: 1.2; }
-.side-best { margin-top: auto; color: var(--muted); font-size: .7rem; text-align: center; font-family: var(--serif); font-style: italic; }
 
 
 
@@ -442,7 +443,7 @@ html.booting .boot {
 }
 #experience::before { content: "=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-="; color: var(--g-deep); }
 #projects::before { content: "<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>"; }
-#stack::before { content: "01001000 01001001 00100001 01001000 01001001 00100001 01001000 01001001 00100001 01001000 01001001 00100001 01001000 01001001"; color: var(--g-deep); }
+#stack::before { content: "\00a0"; }
 #education::before { content: "~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~^~"; }
 #contact::before { content: "★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★ · ☆ · ★"; color: var(--g-2); }
 
@@ -460,17 +461,6 @@ html.booting .boot {
 .sh-sub { margin-top: 12px; color: var(--muted); }
 
 /* every section titled like a different person built it */
-#about .sh h2 {
-  font-family: var(--serif);
-  font-style: italic;
-  font-weight: 700;
-  letter-spacing: 0;
-  font-size: clamp(2rem, 4.4vw, 3.1rem);
-  text-shadow: 3px 3px 0 var(--g-deep);
-}
-#about .sh h2::before { content: "~ "; }
-#about .sh h2 em { color: var(--g-hi); }
-
 #experience .sh h2 {
   font-family: var(--pixel);
   font-weight: 400;
@@ -482,20 +472,6 @@ html.booting .boot {
 }
 #experience .sh h2::before { content: ">> "; color: var(--g-hi); }
 #experience .sh h2 em { color: var(--ink); }
-
-#projects .sh h2,
-#contact .sh h2 {
-  font-family: var(--impact);
-  font-weight: 400;
-  text-transform: uppercase;
-  letter-spacing: .02em;
-  font-size: clamp(2.2rem, 5.2vw, 3.8rem);
-  line-height: 1.02;
-  color: var(--g-hi);
-  text-shadow: 1px 1px 0 #00801a, 2px 2px 0 #006a12, 3px 3px 0 #00560d, 4px 4px 0 #004208, 5px 5px 0 #002e04, 6px 6px 10px #000;
-}
-#projects .sh h2::before, #contact .sh h2::before { content: none; }
-#projects .sh h2 em, #contact .sh h2 em { color: var(--ink); }
 
 #stack .sh h2 {
   font-family: "Courier New", Courier, var(--mono);
@@ -823,25 +799,9 @@ html.booting .boot {
 .shell-input input:focus { outline: none; }
 .shell-input:focus-within { box-shadow: inset 0 -1px 0 var(--g); }
 
-/* footer: counter, webring, 88x31 badges */
+/* footer: webring, 88x31 badges */
 .footer { margin-top: 110px; border-top: 6px ridge #1f7a2c; }
 .footer-inner { display: grid; justify-items: center; gap: 22px; padding: 34px 0 30px; text-align: center; font-size: .8rem; color: var(--muted); }
-
-.counter { font-family: var(--serif); font-size: 1rem; color: var(--ink-2); }
-.odometer {
-  display: inline-block;
-  margin: 0 6px;
-  padding: 0 6px;
-  border: 3px inset #1f7a2c;
-  background: #000;
-  font-family: var(--pixel);
-  font-size: 1.6rem;
-  line-height: 1.1;
-  letter-spacing: .35em;
-  color: var(--g-hi);
-  text-shadow: 0 0 6px rgba(0, 212, 20, .6);
-  vertical-align: middle;
-}
 
 .webring { padding: 10px 22px; border: 3px outset #1f7a2c; }
 .ring-title { font-family: var(--serif); font-weight: 700; font-style: italic; font-size: 1.05rem; color: var(--ink); }

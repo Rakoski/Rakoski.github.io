@@ -23,8 +23,6 @@ const PT = {
   'nav.cv': 'currículo',
 
   'side.time': 'hora local',
-  'side.best': 'melhor visualizado em 1024×768<br>em qualquer navegador',
-
 
   'hero.welcome': 'Bem-vindo ao meu portfolio!',
   'hero.role': 'engenheiro de software full-stack',
@@ -45,7 +43,6 @@ const PT = {
   'stats.degree': 'Bacharelado em Engenharia de Software no IFPR, previsto para dezembro',
   'stats.degreeLink': 'formação',
 
-  'about.title': 'Engenharia de software, <em>do front ao back.</em>',
   'about.p1': 'Sou engenheiro full-stack brasileiro e estudante de Engenharia de Software no Instituto Federal do Paraná. Escrevo código em produção desde 2023, de sistemas ERP até a tela de login de uma startup universitária.',
   'about.p2': 'Gosto de cuidar do fluxo inteiro: modelar os dados, desenhar a API, construir a interface e colocar tudo na nuvem. Ultimamente uso IA para modernizar sistemas legados mais rápido, mantendo o que não dá para pular: code review, observabilidade e cuidado com os dados do cliente.',
   'about.win': 'sobre.txt - Bloco de Notas',
@@ -62,8 +59,7 @@ const PT = {
   'about.c4t': 'ia-no-processo',
   'about.c4': 'Claude Code para acelerar entregas e a modernização de legado, com review e testes ainda decidindo o que vai para produção.',
 
-  'exp.title': 'Entregue em <em>produção.</em>',
-  'exp.sub': 'Os sistemas em que trabalhei, a stack em que rodavam e o que mudou por causa disso.',
+  'exp.title': 'entregue em <em>prod</em>',
   'exp.role': 'Engenheiro de Software Full-stack',
   'exp.current': 'atual',
   'exp.brazil': 'Brasil',
@@ -86,15 +82,13 @@ const PT = {
   'exp.apice.summary': 'Onde a produção começou: APIs em Express, interfaces em React e Redux, rodando na AWS.',
   'exp.apice.b1': 'Construí e mantive APIs de back-end com Express.js, Node.js, TypeScript e JavaScript, e o front-end com React.js e Redux, além de projetos em MySQL, também na AWS.',
 
-  'proj.title': 'Fora do <em>expediente.</em>',
-  'proj.sub': 'Um trabalho de faculdade que levei longe demais, um cliente de verdade e um produto nascido de uma frustração.',
   'proj.new': 'NOVO!',
   'proj.nahero.tag': 'produto · no ar',
-  'proj.nahero.desc': 'Simulados gratuitos. Começou quando não encontrei bons simulados para a prova AWS Cloud Practitioner, então eu mesmo fiz, com Python cuidando da coleta de dados.',
+  'proj.nahero.desc': 'Simulados gratuitos. Começou quando não encontrei bons simulados para a prova AWS Cloud Practitioner, então eu mesmo fiz, com Python cuidando da coleta de dados. Hoje tem mais de 200 usuários e clientes pagantes.',
   'proj.divulgaif.tag': 'plataforma · faculdade',
   'proj.divulgaif.desc': 'Vitrine de projetos para estudantes do IFPR. Era trabalho de curso, mas exagerei: pipelines de CI/CD, padrões de projeto e arquitetura de microsserviços, para mostrar que dá para lidar com complexidade.',
   'proj.amaer.tag': 'cliente real · projeto de extensão',
-  'proj.amaer.desc': 'Site da associação aeronáutica local. Projeto de extensão feito por um time grande usando Scrum de verdade, e ainda um dos meus favoritos.',
+  'proj.amaer.desc': 'Site da associação aeronáutica local. Projeto de extensão.',
 
   'stack.title': 'Ferramentas que uso <em>todo dia.</em>',
   'stack.languages': 'linguagens',
@@ -126,15 +120,11 @@ const PT = {
   'edu.causeTitle': 'Ajude a SPAP!',
   'edu.causeText': 'A sociedade protetora dos animais de Paranavaí. A Cleo aprova esta mensagem.',
 
-  'contact.title': 'Vamos construir <em>algo.</em>',
-  'contact.sub': 'Uma vaga, um projeto ou um problema difícil. Meu e-mail está aberto.',
   'contact.phone': 'telefone',
   'contact.cvLink': 'abrir o currículo ↗',
   'contact.location': 'local',
   'contact.locationText': 'Paraná, Brasil · UTC−3',
   'contact.hint': 'este terminal funciona. digite <kbd>help</kbd> e aperte enter.',
-  'foot.counter': 'você já visitou esta página',
-  'foot.times': 'vez(es) neste navegador',
   'foot.ring': 'o webring do Rakoski',
   'foot.prev': 'anterior',
   'foot.next': 'próximo',

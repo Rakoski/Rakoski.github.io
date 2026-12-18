@@ -476,24 +476,8 @@
   });
 
   /* ------------------------------------------------------------------
-     90s homepage bits: hit counter, webring, last updated, cursor trail
+     90s homepage bits: webring, last updated, cursor trail
      ------------------------------------------------------------------ */
-
-  // Honest hit counter: counts this browser's visits, once per session.
-  const counterEl = document.getElementById('counter');
-  if (counterEl) {
-    let visits = 1;
-    try {
-      visits = parseInt(localStorage.getItem('rakoski.visits') || '0', 10) || 0;
-      if (sessionStorage.getItem('rakoski.counted') !== '1') {
-        visits += 1;
-        localStorage.setItem('rakoski.visits', String(visits));
-        sessionStorage.setItem('rakoski.counted', '1');
-      }
-      visits = Math.max(visits, 1);
-    } catch (_) { visits = 1; }
-    counterEl.textContent = String(visits).padStart(6, '0');
-  }
 
   const RING = ['https://nahero.site', 'https://divulgaif.com.br', 'https://amaer.com.br', 'https://github.com/Rakoski'];
   const ringBtn = document.getElementById('ring-random');
