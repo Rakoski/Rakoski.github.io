@@ -1,541 +1,472 @@
 <!DOCTYPE html>
 <html lang="en">
-
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="meta.pageTitle">Mateus Rakoski Software Engineer</title>
+  <title data-i18n="meta.title">Mateus Rakoski · Full-stack Software Engineer</title>
+  <meta name="description" content="Mateus Stainer Rakoski, full-stack software engineer from Paraná, Brazil. Java, Spring Boot, Node.js, React, Next.js, Angular, AWS and Azure.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Mateus Rakoski · Full-stack Software Engineer">
+  <meta property="og:description" content="Full-stack software engineer. Java, Spring Boot, Node.js, React, AWS and Azure.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rakoski.github.io/">
 
   <link rel="shortcut icon" href="assets/images/my-avatar.png" type="image/svg+xml">
 
-  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Language + boot decided before first paint -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      var lang = null;
+      var q = (location.search.match(/[?&]lang=(pt|en)/i) || [])[1];
+      if (q) lang = q.toLowerCase() === 'pt' ? 'pt-br' : 'en';
+      if (!lang) { try { lang = localStorage.getItem('preferredLanguage'); } catch (e) {} }
+      if (!lang) lang = /^pt/i.test(navigator.language || '') ? 'pt-br' : 'en';
+      if (lang === 'pt-br') d.classList.add('i18n-pending');
+      var booted = false;
+      try { booted = sessionStorage.getItem('rakoski.booted') === '1'; } catch (e) {}
+      var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var forced = /[?&]boot\b/.test(location.search);
+      if (forced || (!booted && !still)) d.classList.add('booting');
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=VT323&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
-  <main>
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="assets/images/my-avatar.png" alt="Mateus Rakoski" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Mateus Rakoski">Mateus Stainer Rakoski</h1>
-
-          <div class="tags">
-            <p class="title" data-i18n="sidebar.job">Software Engineer</p>
-            <p class="title" data-i18n="sidebar.otherJob">FullStack Dev</p>
-          </div>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span data-i18n="sidebar.showContacts">Show Contacts</span>
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="sidebar.email">Email</p>
-              <a href="mailto:mastrakoski@gmail.com" class="contact-link">mastrakoski@gmail.com</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="sidebar.phone">Phone</p>
-              <a href="tel:+5544998260968" class="contact-link">+55 (44) 99136-6838</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="sidebar.github">Github</p>
-              <a href="https://github.com/Rakoski" class="contact-link">github.com/Rakoski</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="sidebar.location">Location</p>
-              <a href="https://www.google.com/maps/d/u/0/viewer?mid=1xwoq78Mcq9A6JWb_prJqYxsHh60&hl=en_US&ll=49.346435966947254%2C154.73367382061932&z=13"
-                class="contact-link" data-i18n="sidebar.locationText">Paraná, Brazil</a>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="clipboard-outline"></ion-icon>
-            </div>
-            <div class="contact-info">
-              <p class="contact-title" data-i18n="sidebar.curriculum">Curriculum</p>
-              <a href="https://shorturl.at/DqYD3" class="contact-link" data-i18n="sidebar.curriculumLink">Click CV</a>
-            </div>
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/mateus-rakoski/" class="social-link">
-              <ion-icon name="logo-LinkedIn" class="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-    <div class="main-content">
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link active" data-nav-link data-nav-key="about" data-i18n="nav.about">About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-nav-key="resume" data-i18n="nav.resume">Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-nav-key="portfolio" data-i18n="nav.portfolio">Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-nav-key="skills" data-i18n="nav.skills">Skills</button>
-          </li>
-
-          <li>
-            <div class="tags">
-              <button id="toggle-language">
-                <img src="./assets/images/usa.svg" alt="Language toggle" id="language-icon" width="30">
-              </button>
-            </div>
-          </li>
-
-        </ul>
-
-      </nav>
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="about.title">About</h2>
-        </header>
-
-        <section class="about-text">
-          <p data-i18n="about.intro">
-            I'm a Brazilian full-stack developer, passionate about innovation and problem-solving. With expertise in
-            both front-end and back-end development, I excel in crafting intuitive user interfaces and architecting
-            robust solutions. From HTML/CSS to Node.js and Spring Boot, I tackle every aspect of the development
-            process, constantly seeking new challenges to expand my skill set.
-          </p>
-
-          <h1 data-i18n="about.descriptionTitle">Description</h1>
-
-          <p data-i18n="about.description">
-            I am an undergraduate Software Engineer from the Federal Institute of Paraná, Brazil. This is my portfolio,
-            where I will showcase a little of my tech stack, test projects for vacancies, college projects, and training
-            projects.
-          </p>
-        </section>
-
-
-        <section class="service">
-
-          <h3 class="h3 service-title" data-i18n="about.whatIDo">What I Do</h3>
-
-          <ul class="service-list">
-
-            <button class="">
-              <li class="service-item">
-
-                <div class="service-icon-box">
-                  <img src="./assets/images/web-programming.svg" alt="Web development icon" width="60">
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title" data-i18n="about.frontendTitle">Front-end</h4>
-
-                  <p class="service-item-text" data-i18n="about.frontendText">
-                    Specializing in creating modern and high-quality web interfaces, I leverage HTML/CSS, JavaScript,
-                    React.js and Next.js to craft engaging user experiences. With a keen eye for design and functionality, I
-                    ensure that each web application I develop is both visually appealing and user-friendly.
-                    Additionally, my expertise extends to developing responsive designs, guaranteeing seamless
-                    experiences across various devices and screen sizes.
-                  </p>
-                </div>
-
-              </li>
-            </button>
-
-            <button class="service-button">
-              <li class="service-item">
-
-                <div class="service-icon-box">
-                  <img src="./assets/images/icon-server.svg" alt="Web development icon" width="60">
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title" data-i18n="about.backendTitle">Back-end</h4>
-
-                  <p class="service-item-text" data-i18n="about.backendText">
-                    Bringing extensive expertise in back-end web development, I proficiently utilize
-                    Java and Spring Boot for the JVM runtime environment. Additionally, my skills
-                    extend to Node.js, where I deliver robust and scalable back-end solutions that
-                    power modern web applications. With a focus on performance and reliability, I design and implement
-                    efficient server-side architectures, ensuring seamless integration with front-end systems and
-                    providing secure data management functionalities.
-                  </p>
-                </div>
-
-              </li>
-            </button>
-
-          </ul>
-
-        </section>
-
-
-        <div class="modal-container" data-modal-container>
-          <div class="overlay" data-overlay></div>
-          <section class="testimonials-modal">
-            <button class="modal-close-btn" data-modal-close-btn></button>
-          </section>
-        </div>
-
-      </article>
-
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="resume.title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3" data-i18n="resume.education">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title" data-i18n="resume.instituteName">Federal Institute of Paraná</h4>
-              <span data-i18n="resume.eduDate">2023 — today</span>
-              <p class="timeline-text" data-i18n="resume.eduText">
-                Bachelorship in Software Engineering; Expected graduation date: Dec. 2026
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3" data-i18n="resume.experience">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <a href="#">
-                <h4 class="h4 timeline-item-title" data-i18n="resume.nextageTitle">Nextage - Fullstack Software Engineer</h4>
-              </a>
-              <div class="timeline-meta">
-                <span data-i18n="resume.nextageLocation">Brazil</span>
-                <span data-i18n="resume.nextageDate">Jun 2025 - Present</span>
-              </div>
-              <p class="timeline-text" data-i18n="resume.nextageBullet1">
-                Contributed to the implementation of B2B ERP systems with PHP, Laravel and jQuery.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.nextageBullet2">
-                Built scalable systems with distributed architectures and microservices, leveraging my skills along with MySQL and PostgreSQL to maintain data integrity across multiple database nodes.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.nextageBullet3">
-                Led the implementation of B2B systems with Java, Spring Boot and React.js.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.nextageBullet4">
-                Developed original systems using Claude Code and AI, applying them to boost productivity and replace parts of legacy systems with modern, high-tech solutions — without giving up necessary processes, code reviews, observability, and concerns about client data protection.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.nextageTech">
-                Technologies: PHP, Laravel, jQuery, Java, Spring Boot, React.js, MySQL, PostgreSQL, Claude Code
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <a href="#">
-                <h4 class="h4 timeline-item-title" data-i18n="resume.unifatecieTitle">Centro Universitário Unifatecie - Fullstack Software Engineer</h4>
-              </a>
-              <div class="timeline-meta">
-                <span data-i18n="resume.unifatecieLocation">Brazil</span>
-                <span data-i18n="resume.unifatecieDate">Mar 2024 - Jun 2025</span>
-              </div>
-              <p class="timeline-text" data-i18n="resume.unifatecieBullet1">
-                Led the refactoring of our startup's website authentication system, which solved a major business problem and increased user growth by 25%.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.unifatecieBullet2">
-                Participated in the UI/UX redesign of our core B2C services, as well as the refactoring of most back-end services to achieve optimization and better use of scalability techniques leveraging Azure and Blob Storage.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.unifatecieBullet3">
-                Applied my knowledge of Azure services to better scale our startup's platform for new users, in addition to making our products scalable and highly available.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.unifatecieTech">
-                Technologies: Next.js, React, Spring Boot, SQL Server, Azure Cloud, Azure Blob Storage
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <a href="https://www.apicesistemas.com.br/index">
-                <h4 class="h4 timeline-item-title" data-i18n="resume.apiceTitle">Ápice Sistemas - Fullstack Software Engineer</h4>
-              </a>
-              <div class="timeline-meta">
-                <span data-i18n="resume.apiceLocation">Brazil</span>
-                <span data-i18n="resume.apiceDate">Jun 2023 - Mar 2024</span>
-              </div>
-              <p class="timeline-text" data-i18n="resume.apiceBullet1">
-                Built and maintained back-end APIs with Express.js, Node.js, TypeScript and JavaScript, and the front-end with React.js and Redux, along with projects in MySQL, also leveraging AWS.
-              </p>
-              <p class="timeline-text" style="margin-top: 10px;" data-i18n="resume.apiceTech">
-                Technologies: Express.js, Node.js, TypeScript, JavaScript, React.js, Redux, MySQL, AWS
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-      </article>
-
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="portfolio.title">Projects</h2>
-        </header>
-
-        <section class="projects">
-
-          <div class="filter-select-box">
-            <button class="filter-select" data-select>
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-            </button>
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="3d modeling">
-              <a href="https://amaer.com.br">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/amaer.png" alt="Amaer website" loading="lazy">
-                </figure>
-                <h3 class="project-title" data-i18n="portfolio.amaerTitle">Amaer</h3>
-                <p class="project-category" data-i18n="portfolio.amaerText">Local Aeronautics Association website. Built as an extension project with massive teamwork and use of scrum, this is one of my very best projects! Uses MySQL, PHP and Laravel.</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="3d modeling">
-              <a href="https://divulgaif.com.br">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/divulgaif.png" alt="DivulgaIF - Project Showcasing website for IFPR's students" loading="lazy">
-                </figure>
-                <h3 class="project-title" data-i18n="portfolio.divulgaifTitle">DivulgaIF</h3>
-                <p class="project-category" data-i18n="portfolio.divulgaifText">Project showcasing website for IFPR's students. Built as coursework but I went overboard including CI/CD pipelines, project patterns and microservice architecture to showcase we can manage complexity. Uses AWS, PostgreSQL, Java, Spring Boot and React.</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="3d modeling">
-              <a href="https://nahero.site">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/nahero-Picsart-AiImageEnhancer.png" alt="nahero.site - Free Practice Exams." loading="lazy">
-                </figure>
-                <h3 class="project-title" data-i18n="portfolio.naheroTitle">nahero.site</h3>
-                <p class="project-category" data-i18n="portfolio.naheroText">Free practice exams. Built primarily after I struggled to find good practice exams for the AWS Cloud Practitioner test. Uses AWS, PostgreSQL, Java, Spring Boot, Angular and Python for data collection.</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="3d modeling">
-              <a href="https://github.com/Rakoski/leetcode-problem-storer">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/project-9.png" alt="Leetcode Problem Storer web app" loading="lazy">
-                </figure>
-                <h3 class="project-title" data-i18n="portfolio.leetcodeTitle">Leetcode Problem Storage web app</h3>
-                <p class="project-category" data-i18n="portfolio.leetcodeText">Leetcode problem storage web app built using Turborepo, Relay, TypeScript, Node.js, React.js, Next.js, GraphQL, and MongoDB. It allows users to store and organize the leetcode problems they have solved.</p>
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="building drawing">
-              <a href="https://github.com/Rakoski/arq-sim-c-processador">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/Signal-cpu-vs-gpu-comparison-Thumb.webp" alt="Monocycle CPU Simulator" loading="lazy">
-                </figure>
-                <h3 class="project-title" data-i18n="portfolio.cpuTitle">Monocycle CPU Simulator</h3>
-                <p class="project-category" data-i18n="portfolio.cpuText">Monocycle pipeline CPU simulator. Supports bare-metal. Made in C & Bash.</p>
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-      <article class="contact" data-page="skills">
-
-        <header>
-          <h2 class="h2 article-title" data-i18n="skills.title">Skills</h2>
-        </header>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title" data-i18n="skills.languages">Languages</h3>
-
-          <ul class="skills-list content-card">
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Python</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Javascript</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Java</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">C</h5></div></li>
-          </ul>
-
-
-          <h3 class="h3 skills-title" data-i18n="skills.frameworks">Frameworks & Libraries</h3>
-
-          <ul class="skills-list content-card">
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Next.js</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">React.js</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Node.js</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Spring Boot</h5></div></li>
-          </ul>
-
-          <h3 class="h3 skills-title" data-i18n="skills.databases">ORMs & Database</h3>
-
-          <ul class="skills-list content-card">
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Hibernate</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Sequelize</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">MySQL</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">SQL Server</h5></div></li>
-          </ul>
-
-          <h3 class="h3 skills-title" data-i18n="skills.testingDevops">Testing & DevOps</h3>
-
-          <ul class="skills-list content-card">
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Vitest</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">JUnit</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">AWS</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">EC2</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">S3</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Docker</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Git & GitHub</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5">Azure DevOps</h5></div></li>
-          </ul>
-
-          <h3 class="h3 skills-title" data-i18n="skills.softSkills">Soft Skills</h3>
-
-          <ul class="skills-list content-card">
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.agile">Agile Methodologies</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.communication">Effective Communication</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.problemSolving">Problem-solving</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.goodNeighbor">Good Neighbor</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.teamwork">Teamwork</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.timeManagement">Time Management</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.stressManagement">Stress Management</h5></div></li>
-            <li class="skills-item"><div class="title-wrapper"><h5 class="h5" data-i18n="skills.resilience">Resilience</h5></div></li>
-          </ul>
-
-          <h3 class="h3 skills-title" data-i18n="skills.solidarityWork">Solidarity Work</h3>
-
-          <ul class="skills-list content-card">
-            <li class="skills-item">
-              <a href="https://www.instagram.com/spap_paranavai/">
-                <div class="title-wrapper">
-                  <img src="./assets/images/cleo.jpeg" alt="Cleo" class="circular-image">
-                  <h5 class="h5" data-i18n="skills.spapText">Help SPAP! Local Animal's protection center</h5>
-                </div>
-                <h5 class="h5" data-i18n="skills.spapInstagram">instagram.com/spap</h5>
-              </a>
-            </li>
-          </ul>
-
-        </section>
-
-      </article>
-
+  <!-- ================= BOOT: tiny, top-left ================= -->
+  <div class="boot" id="boot" role="dialog" aria-modal="true" aria-label="Boot sequence: initiate system? yes. Initiating portfolio." data-i18n-aria="a11y.boot">
+    <pre class="boot-text" id="boot-text" aria-hidden="true"></pre>
+    <p class="boot-hint"><span id="boot-hint">press any key</span> · <button type="button" id="boot-skip">skip</button></p>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#about" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- ================= SIDE FRAME (very 1999) ================= -->
+  <header class="side" id="bar">
+    <p class="side-title" aria-hidden="true">RAKOSKI</p>
+    <p class="side-label" aria-hidden="true">~ menu ~</p>
+    <nav class="bar-tabs" id="bar-tabs" aria-label="Primary" data-i18n-aria="a11y.nav">
+      <a href="#top" data-i18n="nav.home">home</a>
+      <a href="#about" data-i18n="nav.about">about</a>
+      <a href="#experience" data-i18n="nav.experience">experience</a>
+      <a href="#projects" data-i18n="nav.projects">projects</a>
+      <a href="#stack">stack</a>
+      <a href="#education" data-i18n="nav.education">education</a>
+      <a href="#contact" data-i18n="nav.contact">contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="pt-br" aria-pressed="false">PT</button>
     </div>
+    <div class="side-extra">
+      <a class="side-cv" href="https://shorturl.at/DqYD3" target="_blank" rel="noopener">» <span data-i18n="nav.cv">cv</span> ↗</a>
+      <p class="side-clock"><span data-i18n="side.time">local time</span> <b id="clock">--:--</b></p>
+      <p class="side-best" data-i18n="side.best">best viewed at 1024×768<br>in any browser</p>
+    </div>
+  </header>
 
+  <main id="main">
+
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+
+      <div class="wrap hero-grid">
+        <div class="hero-term">
+          <p class="welcome reveal" data-i18n="hero.welcome">Welcome to my homepage!</p>
+          <p class="cmd reveal"><span class="ps1">visitor@rakoski:~$</span> whoami</p>
+          <h1 class="name glitch reveal" data-text="MATEUS RAKOSKI">MATEUS RAKOSKI</h1>
+
+          <p class="cmd reveal"><span class="ps1">visitor@rakoski:~$</span> cat role.txt</p>
+          <p class="role reveal">&gt; <span data-i18n="hero.role">full-stack software engineer</span><span class="caret" aria-hidden="true"></span></p>
+
+          <p class="cmd reveal"><span class="ps1">visitor@rakoski:~$</span> cat about.txt</p>
+          <p class="hero-desc reveal" data-i18n="hero.desc">I work across the whole problem: Java, Spring Boot and Node.js on the server, React, Next.js and Angular on the screen, SQL underneath. Lately I use AI to replace legacy code faster, without skipping code review, observability or care for client data.</p>
+
+          <div class="ctas reveal">
+            <a href="#projects" class="btn btn--solid">[ <span data-i18n="hero.ctaWork">./see-work</span> ]</a>
+            <a href="#contact" class="btn">[ <span data-i18n="hero.ctaTalk">./get-in-touch</span> ]</a>
+            <a href="https://shorturl.at/DqYD3" target="_blank" rel="noopener" class="btn">[ <span data-i18n="hero.ctaCv">cv.pdf</span> ↗ ]</a>
+          </div>
+        </div>
+
+        <aside class="neofetch reveal" aria-label="System summary">
+<pre class="nf-art" aria-hidden="true">███╗   ███╗██████╗
+████╗ ████║██╔══██╗
+██╔████╔██║██████╔╝
+██║╚██╔╝██║██╔══██╗
+██║ ╚═╝ ██║██║  ██║
+╚═╝     ╚═╝╚═╝  ╚═╝</pre>
+          <div class="nf-info">
+            <p class="nf-user"><b>mateus</b>@<b>rakoski</b></p>
+            <p class="nf-rule" aria-hidden="true">--------------</p>
+            <dl>
+              <div><dt>OS</dt><dd data-i18n="nf.os">Full-stack Software Engineer</dd></div>
+              <div><dt>Host</dt><dd>Paraná, BR (UTC−3)</dd></div>
+              <div><dt>Uptime</dt><dd id="uptime">3+ years in production</dd></div>
+              <div><dt>Kernel</dt><dd>Java · Spring Boot</dd></div>
+              <div><dt>Shell</dt><dd>Node.js · TypeScript</dd></div>
+              <div><dt>UI</dt><dd>React · Next.js · Angular</dd></div>
+              <div><dt>DB</dt><dd>PostgreSQL · MySQL · SQL Server</dd></div>
+              <div><dt>Cloud</dt><dd>AWS · Azure</dd></div>
+              <div><dt>AI</dt><dd>Claude Code</dd></div>
+              <div><dt>Locale</dt><dd>en-US · pt-BR</dd></div>
+              <div><dt>Status</dt><dd class="ok" data-i18n="nf.status">shipping to prod</dd></div>
+            </dl>
+            <p class="nf-colors" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="wrap">
+        <div class="stats reveal">
+          <p class="cmd"><span class="ps1">visitor@rakoski:~$</span> ./stats --brief</p>
+          <ul>
+            <li>
+              <strong>3+</strong>
+              <span data-i18n="stats.years">years shipping production code, since Jun 2023</span>
+              <a href="#xp-apice"><span data-i18n="stats.yearsLink">Ápice → Nextage</span> ↘</a>
+            </li>
+            <li>
+              <strong>+25%</strong>
+              <span data-i18n="stats.growth">user growth after I led the auth refactor</span>
+              <a href="#xp-unifatecie"><span data-i18n="stats.growthLink">Unifatecie · auth</span> ↘</a>
+            </li>
+            <li>
+              <strong>3</strong>
+              <span data-i18n="stats.projects">projects live on the web, built after hours</span>
+              <a href="#projects"><span data-i18n="stats.projectsLink">projects</span> ↘</a>
+            </li>
+            <li>
+              <strong>’26</strong>
+              <span data-i18n="stats.degree">B.Sc. in Software Engineering at IFPR, expected December</span>
+              <a href="#education"><span data-i18n="stats.degreeLink">education</span> ↘</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 1 ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <header class="sh reveal">
+          <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">cat about.md</span></p>
+          <h2 data-i18n="about.title">Software engineering, <em>front to back.</em></h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy win reveal">
+            <div class="win-title"><span data-i18n="about.win">about.txt - Notepad</span><span class="win-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="win-menu" aria-hidden="true"><span data-i18n="about.winMenu">File  Edit  Format  View  Help</span></div>
+            <div class="win-body">
+            <p data-i18n="about.p1">I'm a Brazilian full-stack engineer and a Software Engineering undergraduate at the Federal Institute of Paraná. I've been writing production code since 2023, from ERP systems to the login screen of a university startup.</p>
+            <p data-i18n="about.p2">I like owning the whole flow: modeling the data, designing the API, building the interface and putting it on the cloud. Lately I've been using AI to modernize legacy systems faster, while keeping the parts that can't be skipped: code review, observability and care with client data.</p>
+            <dl class="kv">
+              <div><dt data-i18n="about.k1">location</dt><dd data-i18n="about.f1">Paraná · Brazil · UTC−3</dd></div>
+              <div><dt data-i18n="about.k2">degree</dt><dd data-i18n="about.f2">B.Sc. in Software Engineering · IFPR, Dec 2026</dd></div>
+              <div><dt data-i18n="about.k3">languages</dt><dd data-i18n="about.f3">English and Portuguese</dd></div>
+            </dl>
+            </div>
+          </div>
+
+          <div class="boxes">
+            <article class="box reveal">
+              <h3 class="box-label">[ back-end ]</h3>
+              <p data-i18n="about.c1">APIs and services in Java with Spring Boot and in Node.js, on relational databases that need to stay consistent.</p>
+            </article>
+            <article class="box reveal">
+              <h3 class="box-label">[ front-end ]</h3>
+              <p data-i18n="about.c2">Interfaces in React, Next.js and Angular, responsive and built with the person on the other side in mind.</p>
+            </article>
+            <article class="box reveal">
+              <h3 class="box-label">[ cloud ]</h3>
+              <p data-i18n="about.c3">AWS and Azure: EC2, S3, Blob Storage and Docker, so products stay available while the user base grows.</p>
+            </article>
+            <article class="box reveal">
+              <h3 class="box-label">[ <span data-i18n="about.c4t">ai-in-the-loop</span> ]</h3>
+              <p data-i18n="about.c4">Claude Code to speed up delivery and legacy modernization, with review and tests still deciding what ships.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2 EXPERIENCE · git log ================= -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <header class="sh reveal">
+          <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">git log --author="mateus" --graph</span></p>
+          <h2 data-i18n="exp.title">Shipped to <em>prod.</em></h2>
+          <p class="sh-sub" data-i18n="exp.sub">The systems I worked on, the stack they ran on, and what changed because of it.</p>
+        </header>
+
+        <ol class="gitlog">
+
+          <li class="commit reveal" id="xp-nextage">
+            <p class="c-hash">commit a3f9c21 <span class="c-ref">(HEAD -&gt; nextage, <span data-i18n="exp.current">current</span>)</span></p>
+            <h3 class="c-title">Nextage</h3>
+            <dl class="c-meta">
+              <div><dt>Role:</dt><dd data-i18n="exp.role">Full-stack Software Engineer</dd></div>
+              <div><dt>Date:</dt><dd><span data-i18n="exp.nextage.date">Jun 2025 — present</span> · <span data-i18n="exp.brazil">Brazil</span></dd></div>
+            </dl>
+            <p class="c-msg" data-i18n="exp.nextage.summary">B2B ERP systems, from legacy PHP to modern Java and React, with AI in the process and the safeguards still on.</p>
+            <ul class="diff">
+              <li data-i18n="exp.nextage.b1">Contributed to the implementation of B2B ERP systems with PHP, Laravel and jQuery.</li>
+              <li data-i18n="exp.nextage.b2">Built scalable systems with distributed architectures and microservices, using MySQL and PostgreSQL to keep data integrity across multiple database nodes.</li>
+              <li data-i18n="exp.nextage.b3">Led the implementation of B2B systems with Java, Spring Boot and React.js.</li>
+              <li data-i18n="exp.nextage.b4">Developed new systems with Claude Code and AI to boost productivity and replace parts of legacy systems with modern solutions, without giving up the necessary processes, code reviews, observability and care for client data protection.</li>
+            </ul>
+            <ul class="tags"><li>php</li><li>laravel</li><li>jquery</li><li>java</li><li>spring-boot</li><li>react</li><li>mysql</li><li>postgresql</li><li>claude-code</li></ul>
+          </li>
+
+          <li class="commit reveal" id="xp-unifatecie">
+            <p class="c-hash">commit 7be04d8 <span class="c-kpi">+25% <span data-i18n="exp.unifatecie.kpi">user growth</span></span></p>
+            <h3 class="c-title">Centro Universitário Unifatecie</h3>
+            <dl class="c-meta">
+              <div><dt>Role:</dt><dd data-i18n="exp.role">Full-stack Software Engineer</dd></div>
+              <div><dt>Date:</dt><dd><span data-i18n="exp.unifatecie.date">Mar 2024 — Jun 2025</span> · <span data-i18n="exp.brazil">Brazil</span></dd></div>
+            </dl>
+            <p class="c-msg" data-i18n="exp.unifatecie.summary">Product engineering at startup speed: authentication, UX and the Azure infrastructure underneath.</p>
+            <ul class="diff">
+              <li data-i18n="exp.unifatecie.b1">Led the refactoring of our startup's website authentication system, which solved a major business problem and increased user growth by 25%.</li>
+              <li data-i18n="exp.unifatecie.b2">Took part in the UI/UX redesign of our core B2C services, and in refactoring most back-end services for better performance and scalability with Azure and Blob Storage.</li>
+              <li data-i18n="exp.unifatecie.b3">Applied Azure services to scale the platform for new users, keeping our products scalable and highly available.</li>
+            </ul>
+            <ul class="tags"><li>next.js</li><li>react</li><li>spring-boot</li><li>sql-server</li><li>azure</li><li>blob-storage</li></ul>
+          </li>
+
+          <li class="commit reveal" id="xp-apice">
+            <p class="c-hash">commit 1c0e5f2 <span class="c-ref">(tag: first-prod)</span></p>
+            <h3 class="c-title"><a href="https://www.apicesistemas.com.br/index" target="_blank" rel="noopener">Ápice Sistemas ↗</a></h3>
+            <dl class="c-meta">
+              <div><dt>Role:</dt><dd data-i18n="exp.role">Full-stack Software Engineer</dd></div>
+              <div><dt>Date:</dt><dd><span data-i18n="exp.apice.date">Jun 2023 — Mar 2024</span> · <span data-i18n="exp.brazil">Brazil</span></dd></div>
+            </dl>
+            <p class="c-msg" data-i18n="exp.apice.summary">Where production started: APIs in Express, interfaces in React and Redux, running on AWS.</p>
+            <ul class="diff">
+              <li data-i18n="exp.apice.b1">Built and maintained back-end APIs with Express.js, Node.js, TypeScript and JavaScript, and the front end with React.js and Redux, along with MySQL projects, also on AWS.</li>
+            </ul>
+            <ul class="tags"><li>express</li><li>node.js</li><li>typescript</li><li>javascript</li><li>react</li><li>redux</li><li>mysql</li><li>aws</li></ul>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 3 PROJECTS · ls -la ================= -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <header class="sh reveal">
+          <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">ls -la ./projects</span></p>
+          <h2 data-i18n="proj.title">After <em>hours.</em></h2>
+          <p class="sh-sub" data-i18n="proj.sub">Coursework I took too far, a real client, and a product born out of frustration.</p>
+        </header>
+
+        <div class="projects">
+
+          <a class="project project--featured reveal" href="https://nahero.site" target="_blank" rel="noopener">
+            <figure class="p-img p-img--logo"><img src="assets/images/nahero-Picsart-AiImageEnhancer.png" alt="nahero.site logo" loading="lazy"></figure>
+            <div class="p-body">
+              <p class="p-perm">drwxr-xr-x &nbsp;mateus &nbsp;<span data-i18n="proj.nahero.tag">product · live</span></p>
+              <h3>nahero.site/ <span class="new-badge" data-i18n="proj.new">NEW!</span></h3>
+              <p class="p-desc" data-i18n="proj.nahero.desc">Free practice exams. It started when I couldn't find good practice tests for the AWS Cloud Practitioner exam, so I built them, with Python handling data collection.</p>
+              <ul class="tags"><li>aws</li><li>postgresql</li><li>java</li><li>spring-boot</li><li>angular</li><li>python</li></ul>
+              <span class="p-open">$ open nahero.site ↗</span>
+            </div>
+          </a>
+
+          <a class="project reveal" href="https://divulgaif.com.br" target="_blank" rel="noopener">
+            <figure class="p-img"><img src="assets/images/divulgaif.png" alt="DivulgaIF home page" loading="lazy"></figure>
+            <div class="p-body">
+              <p class="p-perm">drwxr-xr-x &nbsp;mateus &nbsp;<span data-i18n="proj.divulgaif.tag">platform · coursework</span></p>
+              <h3>divulgaif/</h3>
+              <p class="p-desc" data-i18n="proj.divulgaif.desc">Project showcase for IFPR students. It was coursework, but I went overboard: CI/CD pipelines, design patterns and a microservice architecture, to show we can handle complexity.</p>
+              <ul class="tags"><li>aws</li><li>postgresql</li><li>java</li><li>spring-boot</li><li>react</li></ul>
+              <span class="p-open">$ open divulgaif.com.br ↗</span>
+            </div>
+          </a>
+
+          <a class="project reveal" href="https://amaer.com.br" target="_blank" rel="noopener">
+            <figure class="p-img"><img src="assets/images/amaer.png" alt="Amaer home page" loading="lazy"></figure>
+            <div class="p-body">
+              <p class="p-perm">drwxr-xr-x &nbsp;mateus &nbsp;<span data-i18n="proj.amaer.tag">real client · extension project</span></p>
+              <h3>amaer/</h3>
+              <p class="p-desc" data-i18n="proj.amaer.desc">Website for the local aeronautics association. An extension project built by a big team running Scrum for real, and still one of my favorites.</p>
+              <ul class="tags"><li>mysql</li><li>php</li><li>laravel</li></ul>
+              <span class="p-open">$ open amaer.com.br ↗</span>
+            </div>
+          </a>
+
+        </div>
+
+        <p class="more reveal"><a href="https://github.com/Rakoski?tab=repositories" target="_blank" rel="noopener" class="link">$ cd github.com/Rakoski <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <!-- ================= 4 STACK · tree ================= -->
+    <section class="section" id="stack">
+      <div class="wrap">
+        <header class="sh reveal">
+          <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">tree ./stack</span></p>
+          <h2 data-i18n="stack.title">Tools I use <em>every day.</em></h2>
+        </header>
+
+        <div class="tree reveal">
+          <p class="tree-root">./stack</p>
+          <div class="tree-cols">
+            <div class="tree-dir">
+              <p><span data-i18n="stack.languages">languages</span>/</p>
+              <ul><li>java</li><li>javascript</li><li>typescript</li><li>python</li><li>php</li><li>c</li></ul>
+            </div>
+            <div class="tree-dir">
+              <p>back-end/</p>
+              <ul><li>spring-boot</li><li>node.js</li><li>express</li><li>laravel</li><li>graphql</li><li data-i18n="stack.microservices">microservices</li></ul>
+            </div>
+            <div class="tree-dir">
+              <p>front-end/</p>
+              <ul><li>react</li><li>next.js</li><li>angular</li><li>redux</li><li>relay</li><li>jquery</li></ul>
+            </div>
+            <div class="tree-dir">
+              <p><span data-i18n="stack.data">data</span>/</p>
+              <ul><li>postgresql</li><li>mysql</li><li>sql-server</li><li>mongodb</li><li>hibernate</li><li>sequelize</li></ul>
+            </div>
+            <div class="tree-dir">
+              <p>cloud-devops/</p>
+              <ul><li>aws (ec2, s3)</li><li>azure (blob storage)</li><li>docker</li><li>azure-devops</li><li>ci-cd</li><li>git</li></ul>
+            </div>
+            <div class="tree-dir">
+              <p><span data-i18n="stack.testing">testing-ai</span>/</p>
+              <ul><li>junit</li><li>vitest</li><li>claude-code</li></ul>
+            </div>
+            <div class="tree-dir tree-dir--wide">
+              <p><span data-i18n="stack.human">human</span>/</p>
+              <ul class="tree-inline">
+                <li data-i18n="stack.agile">agile methodologies</li>
+                <li data-i18n="stack.communication">effective communication</li>
+                <li data-i18n="stack.problem">problem-solving</li>
+                <li data-i18n="stack.teamwork">teamwork</li>
+                <li data-i18n="stack.time">time management</li>
+                <li data-i18n="stack.stress">stress management</li>
+                <li data-i18n="stack.resilience">resilience</li>
+                <li data-i18n="stack.neighbor">good neighbor</li>
+              </ul>
+            </div>
+          </div>
+          <p class="tree-sum" data-i18n="stack.sum">7 directories, 41 files</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5 EDUCATION ================= -->
+    <section class="section" id="education">
+      <div class="wrap">
+        <header class="sh reveal">
+          <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">cat education.txt</span></p>
+          <h2 data-i18n="edu.title">Still <em>training.</em></h2>
+        </header>
+
+        <div class="edu-grid">
+          <article class="box edu reveal">
+            <h3 class="box-label">[ ifpr ]</h3>
+            <dl class="kv">
+              <div><dt data-i18n="edu.kDegree">degree</dt><dd data-i18n="edu.degree">B.Sc. in Software Engineering</dd></div>
+              <div><dt data-i18n="edu.kSchool">school</dt><dd data-i18n="edu.school">Federal Institute of Paraná · IFPR</dd></div>
+              <div><dt data-i18n="edu.kPeriod">period</dt><dd data-i18n="edu.date">2023 — Dec 2026 (expected)</dd></div>
+              <div><dt data-i18n="edu.kStatus">status</dt><dd><span class="bar-ascii" id="degree-bar">[███████████████████░] 96%</span></dd></div>
+            </dl>
+            <p class="uc"><span data-i18n="edu.uc">degree under construction</span></p>
+            <p class="edu-note">// <span data-i18n="edu.note">Where DivulgaIF and Amaer came from.</span></p>
+          </article>
+
+          <a class="box cause reveal" href="https://www.instagram.com/spap_paranavai/" target="_blank" rel="noopener">
+            <h3 class="box-label">[ <span data-i18n="edu.causeLabel">volunteer</span> ]</h3>
+            <div class="cause-inner">
+              <img src="assets/images/cleo.jpeg" alt="Cleo" loading="lazy">
+              <div>
+                <p class="cause-title" data-i18n="edu.causeTitle">Help SPAP!</p>
+                <p data-i18n="edu.causeText">The animal protection society in Paranavaí. Cleo approves of this message.</p>
+                <span class="link">@spap_paranavai ↗</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6 CONTACT · interactive shell ================= -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <header class="sh reveal">
+          <p class="cmd"><span class="ps1">~/rakoski $</span> <span class="typed">./contact.sh</span></p>
+          <h2 data-i18n="contact.title">Let's build <em>something.</em></h2>
+          <p class="sh-sub" data-i18n="contact.sub">A job, a project or a hard problem. My inbox is open.</p>
+        </header>
+
+        <a class="big-mail reveal" href="mailto:mastrakoski@gmail.com">mastrakoski@gmail.com<span class="caret" aria-hidden="true"></span></a>
+
+        <div class="shell reveal">
+          <div class="shell-title" aria-hidden="true"><span>contact.sh — bash — 80×24</span></div>
+          <div class="shell-body" id="shell-body">
+            <dl class="links">
+              <div><dt>email</dt><dd><a href="mailto:mastrakoski@gmail.com">mastrakoski@gmail.com</a></dd></div>
+              <div><dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/mateus-rakoski/" target="_blank" rel="noopener">in/mateus-rakoski ↗</a></dd></div>
+              <div><dt>github</dt><dd><a href="https://github.com/Rakoski" target="_blank" rel="noopener">github.com/Rakoski ↗</a></dd></div>
+              <div><dt data-i18n="contact.phone">phone</dt><dd><a href="tel:+5544991366838">+55 (44) 99136-6838</a></dd></div>
+              <div><dt>cv</dt><dd><a href="https://shorturl.at/DqYD3" target="_blank" rel="noopener" data-i18n="contact.cvLink">open the résumé ↗</a></dd></div>
+              <div><dt data-i18n="contact.location">location</dt><dd data-i18n="contact.locationText">Paraná, Brazil · UTC−3</dd></div>
+            </dl>
+            <p class="shell-hint">// <span data-i18n="contact.hint">this terminal works. type <kbd>help</kbd> and press enter.</span></p>
+            <div class="shell-out" id="shell-out" aria-live="polite"></div>
+          </div>
+          <form class="shell-input" id="shell-form" autocomplete="off">
+            <label for="shell-in" class="ps1">visitor@rakoski:~$</label>
+            <input id="shell-in" type="text" spellcheck="false" autocapitalize="off" enterkeyhint="go">
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script src="./assets/js/script.js"></script>
-  <script src="./assets/locales/translations.js"></script>
-  <script src="./assets/js/i18n.js"></script>
+  <footer class="footer">
+    <div class="wrap footer-inner">
 
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+      <p class="counter"><span data-i18n="foot.counter">you have visited this page</span> <span class="odometer" id="counter">000001</span> <span data-i18n="foot.times">time(s) from this browser</span></p>
 
+      <nav class="webring" aria-label="Webring">
+        <p class="ring-title"><span aria-hidden="true">☠</span> <span data-i18n="foot.ring">the Rakoski webring</span> <span aria-hidden="true">☠</span></p>
+        <p class="ring-links">
+          <a href="https://github.com/Rakoski" target="_blank" rel="noopener">« <span data-i18n="foot.prev">prev</span></a>
+          <button type="button" id="ring-random" data-i18n="foot.random">random</button>
+          <a href="https://nahero.site" target="_blank" rel="noopener"><span data-i18n="foot.next">next</span> »</a>
+        </p>
+      </nav>
+
+      <ul class="badges" aria-label="Badges">
+        <li class="bdg"><b>JAVA</b><span>POWERED</span></li>
+        <li class="bdg bdg--inv"><b>GREEN</b><span>ON BLACK</span></li>
+        <li class="bdg"><b>MADE IN</b><span>PARANÁ</span></li>
+        <li class="bdg bdg--inv"><b>EN</b><span>PT-BR</span></li>
+        <li class="bdg"><b>CLEO</b><span>APPROVED</span></li>
+        <li class="bdg bdg--inv"><b>NO</b><span>COOKIES</span></li>
+        <li class="bdg"><b>Y2K</b><span>COMPLIANT</span></li>
+      </ul>
+
+      <p class="foot-meta">[exit 0] © 2026 Mateus Stainer Rakoski · <span data-i18n="foot.updated">last updated</span> <time id="updated">2026</time> · <button type="button" class="reboot" id="reboot">[ ./reboot ]</button></p>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" id="to-top" aria-label="Back to top" data-i18n-aria="a11y.top">[↑]</a>
+
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
-
 </html>
